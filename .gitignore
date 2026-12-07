@@ -92,3 +92,6 @@ lint/tmp/
 # other
 /keystore.properties
 /key/
+
+# Firebase config
+google-services.json
